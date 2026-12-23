@@ -12,7 +12,7 @@ platform engineering and reliability.
 - Observability: Prometheus, Grafana, VictoriaMetrics, Loki
 - Cloud: Yandex Cloud
 - Databases & messaging: PostgreSQL, Redis, Kafka
-- Languages: Python, Bash, PHP
+- Languages: Python, Bash, Go, PHP, TS/JS
 
 ### Interests
 
